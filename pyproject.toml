@@ -37,6 +37,9 @@ dev = [
 line-length = 110
 target-version = "py311"
 
+[tool.ruff.format]
+exclude = ["scripts/build_dataset.py"]  # uma linha por chamado facilita a revisão do gabarito
+
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP", "ANN", "SIM", "RUF"]
 ignore = ["RUF001", "RUF002", "RUF003", "ANN401"]
