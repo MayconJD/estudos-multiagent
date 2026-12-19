@@ -66,7 +66,8 @@ async def triage(req: TriageRequest) -> TriageResponse:
 
     ticket = Ticket(id=f"API-{uuid.uuid4().hex[:8]}", **req.ticket.model_dump())
     label = "asymmetric" if req.architecture == "asymmetric" else f"symmetric-{req.model}"
-    # Sem run_dir: na API os traces ficam em memória (o lote de avaliação é que grava em runs/).
+    # Sem run_dir: na API os traces ficam em memória.
+    # O lote de avaliação é que grava em resultados/execucoes/.
     ctx = RunContext(label, settings, mock, {ticket.id: ticket}, run_dir=None)
     if req.architecture == "asymmetric":
         [result] = await run_asymmetric([ticket], ctx)

@@ -7,7 +7,7 @@
     "symmetric-small": {
       "runs": [
         {
-          "run_dir": "runs/20261219T205154Z_symmetric-small_test_r1",
+          "run_dir": "resultados/execucoes/20261219T205154Z_symmetric-small_test_r1",
           "meta": {
             "config": "symmetric-small",
             "split": "test",
@@ -61,7 +61,7 @@
           }
         },
         {
-          "run_dir": "runs/20261219T205227Z_symmetric-small_test_r2",
+          "run_dir": "resultados/execucoes/20261219T205227Z_symmetric-small_test_r2",
           "meta": {
             "config": "symmetric-small",
             "split": "test",
@@ -115,7 +115,7 @@
           }
         },
         {
-          "run_dir": "runs/20261219T205300Z_symmetric-small_test_r3",
+          "run_dir": "resultados/execucoes/20261219T205300Z_symmetric-small_test_r3",
           "meta": {
             "config": "symmetric-small",
             "split": "test",
@@ -275,7 +275,7 @@
     "symmetric-large": {
       "runs": [
         {
-          "run_dir": "runs/20261219T205333Z_symmetric-large_test_r1",
+          "run_dir": "resultados/execucoes/20261219T205333Z_symmetric-large_test_r1",
           "meta": {
             "config": "symmetric-large",
             "split": "test",
@@ -329,7 +329,7 @@
           }
         },
         {
-          "run_dir": "runs/20261219T205430Z_symmetric-large_test_r2",
+          "run_dir": "resultados/execucoes/20261219T205430Z_symmetric-large_test_r2",
           "meta": {
             "config": "symmetric-large",
             "split": "test",
@@ -383,7 +383,7 @@
           }
         },
         {
-          "run_dir": "runs/20261219T205526Z_symmetric-large_test_r3",
+          "run_dir": "resultados/execucoes/20261219T205526Z_symmetric-large_test_r3",
           "meta": {
             "config": "symmetric-large",
             "split": "test",
@@ -543,7 +543,7 @@
     "asymmetric": {
       "runs": [
         {
-          "run_dir": "runs/20261219T205623Z_asymmetric_test_r1",
+          "run_dir": "resultados/execucoes/20261219T205623Z_asymmetric_test_r1",
           "meta": {
             "config": "asymmetric",
             "split": "test",
@@ -597,7 +597,7 @@
           }
         },
         {
-          "run_dir": "runs/20261219T205716Z_asymmetric_test_r2",
+          "run_dir": "resultados/execucoes/20261219T205716Z_asymmetric_test_r2",
           "meta": {
             "config": "asymmetric",
             "split": "test",
@@ -651,7 +651,7 @@
           }
         },
         {
-          "run_dir": "runs/20261219T205812Z_asymmetric_test_r3",
+          "run_dir": "resultados/execucoes/20261219T205812Z_asymmetric_test_r3",
           "meta": {
             "config": "asymmetric",
             "split": "test",

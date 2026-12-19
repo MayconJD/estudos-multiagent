@@ -199,7 +199,7 @@ importam: tokens de entrada **em cache** custam bem menos, e a DeepSeek cobra me
 **fora do horário de pico**.
 
 **No código.** `TracingPlugin` em `src/triage/plugins.py` grava em
-`runs/<timestamp>/traces.jsonl` os tokens (com e sem cache), a latência, o custo, a tarifa
+`resultados/execucoes/<timestamp>/traces.jsonl` os tokens (com e sem cache), a latência, o custo, a tarifa
 aplicada, as tentativas e os erros. `src/triage/cost.py` calcula o custo com a tarifa do
 horário; `triage estimate` usa os traces reais para estimar o custo antes de rodar.
 

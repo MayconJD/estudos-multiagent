@@ -1,4 +1,4 @@
-"""Gera results/report.md e os gráficos a partir de results/eval_<split>.json."""
+"""Gera resultados/report.md e os gráficos a partir de resultados/eval_<split>.json."""
 
 from __future__ import annotations
 

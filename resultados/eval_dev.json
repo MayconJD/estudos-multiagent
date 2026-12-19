@@ -7,7 +7,7 @@
     "symmetric-small": {
       "runs": [
         {
-          "run_dir": "runs/20261219T205046Z_symmetric-small_dev_r1",
+          "run_dir": "resultados/execucoes/20261219T205046Z_symmetric-small_dev_r1",
           "meta": {
             "config": "symmetric-small",
             "split": "dev",
@@ -163,7 +163,7 @@
     "symmetric-large": {
       "runs": [
         {
-          "run_dir": "runs/20261219T205055Z_symmetric-large_dev_r1",
+          "run_dir": "resultados/execucoes/20261219T205055Z_symmetric-large_dev_r1",
           "meta": {
             "config": "symmetric-large",
             "split": "dev",
@@ -319,7 +319,7 @@
     "asymmetric": {
       "runs": [
         {
-          "run_dir": "runs/20261219T205111Z_asymmetric_dev_r1",
+          "run_dir": "resultados/execucoes/20261219T205111Z_asymmetric_dev_r1",
           "meta": {
             "config": "asymmetric",
             "split": "dev",

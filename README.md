@@ -47,7 +47,7 @@ flowchart LR
 
 Nas duas arquiteturas, toda chamada ao modelo passa por dois plugins do ADK: mascaramento de
 dados pessoais (`before_model_callback`) e observabilidade (tokens, custo, latência,
-tentativas e erros em `runs/<timestamp>/traces.jsonl`). As duas usam o **mesmo prompt base**,
+tentativas e erros em `resultados/execucoes/<timestamp>/traces.jsonl`). As duas usam o **mesmo prompt base**,
 gerado a partir de [`docs/criterios.md`](docs/criterios.md).
 
 ## 3. Como rodar
@@ -65,7 +65,7 @@ para exercitar o código.
 ```bash
 uv run triage run --arch asymmetric --split dev --mock
 uv run triage eval --split test --repeats 3 --mock
-uv run triage report --split test --mock      # gera results/report_mock.md
+uv run triage report --split test --mock      # gera resultados/report_mock.md
 uv run pytest
 ```
 
@@ -76,7 +76,7 @@ cp .env.example .env      # preencha DEEPSEEK_API_KEY, MODEL_SMALL e MODEL_LARGE
 uv run triage estimate --split test           # estima o custo antes de rodar
 uv run triage run --arch symmetric --model small --split dev --limit 5
 uv run triage eval --split test --repeats 3
-uv run triage report                          # gera results/report.md
+uv run triage report                          # gera resultados/report.md
 ```
 
 Os IDs de modelo vêm só das variáveis de ambiente, no formato LiteLLM
@@ -112,7 +112,9 @@ raciocínio desligado.
 - Preços consultados em 19/12/2026 em https://api-docs.deepseek.com/quick_start/pricing.
 
 Média ± desvio padrão de 3 execuções. "Correto" = categoria, prioridade e fila iguais ao
-gabarito. Relatório completo em [`results/report.md`](results/report.md).
+gabarito. Tudo o que as execuções geraram está em [`resultados/`](resultados/): a análise
+completa em [`resultados/insights.md`](resultados/insights.md), o relatório automático em
+[`resultados/report.md`](resultados/report.md) e os traces de cada execução.
 
 | Métrica | symmetric-small | symmetric-large | asymmetric |
 |---|---|---|---|
@@ -128,7 +130,7 @@ gabarito. Relatório completo em [`results/report.md`](results/report.md).
 | Latência p50 / p95 (s) | 1,03 / 1,34 | 1,86 / 2,22 | 1,07 / 3,46 |
 | Falhas de validação | 0 | 0 | 0 |
 
-![Acerto x custo](results/pareto.png)
+![Acerto x custo](resultados/pareto.png)
 
 **O que os números dizem:**
 
@@ -231,6 +233,7 @@ nova tentativa apareça no trace.
 ```
 config/pricing.yaml         preços por milhão de tokens, fonte e tarifa por horário
 data/tickets.jsonl          150 chamados sintéticos com gabarito (dev/test)
+resultados/                 relatórios, gráficos, insights e traces das execuções reais
 docs/criterios.md           regras de negócio: fonte única do prompt e do gabarito
 docs/fundamentos.md         teoria, referências e aplicação no dia a dia
 scripts/build_dataset.py    gera o conjunto de dados

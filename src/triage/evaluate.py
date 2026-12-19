@@ -12,7 +12,7 @@ from triage.config import ROOT
 from triage.metrics import mean_std
 from triage.pipeline import CONFIGS, new_run_dir, run_config
 
-RESULTS_DIR = ROOT / "results"
+RESULTS_DIR = ROOT / "resultados"
 
 
 def eval_path(split: str, mock: bool) -> Path:

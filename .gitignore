@@ -5,14 +5,14 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 .mypy_cache/
-runs/*
-!runs/.gitkeep
-# Execuções reais citadas no README/relatório ficam versionadas para auditoria
-!runs/*_test_r[0-9]/
-!runs/20261219T204646Z_asymmetric_dev/
-runs/*_mock/
+# Execuções: só as reais citadas nos relatórios são versionadas (ver resultados/README.md)
+resultados/execucoes/*
+!resultados/execucoes/.gitkeep
+!resultados/execucoes/*_test_r[0-9]/
+!resultados/execucoes/*_dev/
+!resultados/execucoes/*_dev_r[0-9]/
 dist/
 *.egg-info/
 
 # Saídas simuladas (MockLlm) não são resultados
-results/*_mock*
+resultados/*_mock*

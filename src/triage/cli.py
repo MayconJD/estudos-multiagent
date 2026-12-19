@@ -43,7 +43,7 @@ def run(
     mock: MockOpt = False,
     limit: LimitOpt = None,
 ) -> None:
-    """Roda uma configuração e grava traces, roteamento e métricas em runs/."""
+    """Roda uma configuração e grava traces, roteamento e métricas em resultados/execucoes/."""
     size = model.value if arch is Arch.symmetric else None
     label = config_label(arch.value, size)
     run_dir = new_run_dir(f"{label}_{split.value}{'_mock' if mock else ''}")
@@ -59,7 +59,7 @@ def eval_cmd(
     mock: MockOpt = False,
     limit: LimitOpt = None,
 ) -> None:
-    """Roda todas as configurações N vezes e salva results/eval_<split>.json."""
+    """Roda todas as configurações N vezes e salva resultados/eval_<split>.json."""
     from triage.evaluate import eval_path, run_eval
 
     asyncio.run(run_eval(split.value, repeats, mock=mock, limit=limit, on_progress=typer.echo))
@@ -71,7 +71,7 @@ def report(
     split: Annotated[Split, typer.Option()] = Split.test,
     mock: Annotated[bool, typer.Option(help="Usa a avaliação simulada")] = False,
 ) -> None:
-    """Gera results/report.md e os gráficos a partir da avaliação salva."""
+    """Gera resultados/report.md e os gráficos a partir da avaliação salva."""
     from triage.report import build_report
 
     path = build_report(split.value, mock=mock)

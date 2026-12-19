@@ -18,7 +18,7 @@ from triage.metrics import compute_metrics
 from triage.schemas import Ticket, TicketResult
 
 DATA_PATH = ROOT / "data" / "tickets.jsonl"
-RUNS_DIR = ROOT / "runs"
+RUNS_DIR = ROOT / "resultados" / "execucoes"
 
 CONFIGS = {
     "symmetric-small": ("symmetric", "small"),

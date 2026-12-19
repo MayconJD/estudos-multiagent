@@ -1,6 +1,6 @@
 # Relatório de avaliação
 
-Gerado automaticamente por `triage report` a partir de `results/eval_test.json`.
+Gerado automaticamente por `triage report` a partir de `resultados/eval_test.json`.
 
 - **Split:** `test` (120 chamados) · **Repetições:** 3 por configuração
 - **Modelo pequeno:** `deepseek/deepseek-flash` · **Modelo grande:** `deepseek/deepseek-v4-pro`
@@ -66,12 +66,12 @@ Melhor configuração pelo acerto completo (empate decidido pelo menor custo). L
 
 | Configuração | Rep. | Início (UTC) | Tarifa | Pasta |
 |---|---|---|---|---|
-| symmetric-small | r1 | 2026-12-19T20:51:54+00:00 | off_peak | `runs/20261219T205154Z_symmetric-small_test_r1` |
-| symmetric-small | r2 | 2026-12-19T20:52:27+00:00 | off_peak | `runs/20261219T205227Z_symmetric-small_test_r2` |
-| symmetric-small | r3 | 2026-12-19T20:53:00+00:00 | off_peak | `runs/20261219T205300Z_symmetric-small_test_r3` |
-| symmetric-large | r1 | 2026-12-19T20:53:33+00:00 | off_peak | `runs/20261219T205333Z_symmetric-large_test_r1` |
-| symmetric-large | r2 | 2026-12-19T20:54:30+00:00 | off_peak | `runs/20261219T205430Z_symmetric-large_test_r2` |
-| symmetric-large | r3 | 2026-12-19T20:55:26+00:00 | off_peak | `runs/20261219T205526Z_symmetric-large_test_r3` |
-| asymmetric | r1 | 2026-12-19T20:56:23+00:00 | off_peak | `runs/20261219T205623Z_asymmetric_test_r1` |
-| asymmetric | r2 | 2026-12-19T20:57:16+00:00 | off_peak | `runs/20261219T205716Z_asymmetric_test_r2` |
-| asymmetric | r3 | 2026-12-19T20:58:12+00:00 | off_peak | `runs/20261219T205812Z_asymmetric_test_r3` |
+| symmetric-small | r1 | 2026-12-19T20:51:54+00:00 | off_peak | `resultados/execucoes/20261219T205154Z_symmetric-small_test_r1` |
+| symmetric-small | r2 | 2026-12-19T20:52:27+00:00 | off_peak | `resultados/execucoes/20261219T205227Z_symmetric-small_test_r2` |
+| symmetric-small | r3 | 2026-12-19T20:53:00+00:00 | off_peak | `resultados/execucoes/20261219T205300Z_symmetric-small_test_r3` |
+| symmetric-large | r1 | 2026-12-19T20:53:33+00:00 | off_peak | `resultados/execucoes/20261219T205333Z_symmetric-large_test_r1` |
+| symmetric-large | r2 | 2026-12-19T20:54:30+00:00 | off_peak | `resultados/execucoes/20261219T205430Z_symmetric-large_test_r2` |
+| symmetric-large | r3 | 2026-12-19T20:55:26+00:00 | off_peak | `resultados/execucoes/20261219T205526Z_symmetric-large_test_r3` |
+| asymmetric | r1 | 2026-12-19T20:56:23+00:00 | off_peak | `resultados/execucoes/20261219T205623Z_asymmetric_test_r1` |
+| asymmetric | r2 | 2026-12-19T20:57:16+00:00 | off_peak | `resultados/execucoes/20261219T205716Z_asymmetric_test_r2` |
+| asymmetric | r3 | 2026-12-19T20:58:12+00:00 | off_peak | `resultados/execucoes/20261219T205812Z_asymmetric_test_r3` |
