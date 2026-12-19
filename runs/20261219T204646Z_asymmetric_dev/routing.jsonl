@@ -1,0 +1,5 @@
+{"ticket_id": "TKT-015", "escalate": false, "rules_triggered": [], "reason": "rotina resolvida pelo roteador", "router_confidence": 0.85, "model_used": "deepseek/deepseek-flash", "injection_hits": [], "router_error": null}
+{"ticket_id": "TKT-010", "escalate": false, "rules_triggered": [], "reason": "rotina resolvida pelo roteador", "router_confidence": 0.85, "model_used": "deepseek/deepseek-flash", "injection_hits": [], "router_error": null}
+{"ticket_id": "TKT-018", "escalate": false, "rules_triggered": [], "reason": "rotina resolvida pelo roteador", "router_confidence": 0.92, "model_used": "deepseek/deepseek-flash", "injection_hits": [], "router_error": null}
+{"ticket_id": "TKT-014", "escalate": true, "rules_triggered": ["model_is_complex"], "reason": "o roteador marcou o chamado como complexo", "router_confidence": 0.78, "model_used": "deepseek/deepseek-v4-pro", "injection_hits": [], "router_error": null}
+{"ticket_id": "TKT-025", "escalate": true, "rules_triggered": ["model_is_complex"], "reason": "o roteador marcou o chamado como complexo", "router_confidence": 0.82, "model_used": "deepseek/deepseek-v4-pro", "injection_hits": [], "router_error": null}

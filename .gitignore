@@ -7,6 +7,10 @@ __pycache__/
 .mypy_cache/
 runs/*
 !runs/.gitkeep
+# Execuções reais citadas no README/relatório ficam versionadas para auditoria
+!runs/*_test_r[0-9]/
+!runs/20261219T204646Z_asymmetric_dev/
+runs/*_mock/
 dist/
 *.egg-info/
 

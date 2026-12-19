@@ -1,0 +1,24 @@
+{
+  "config": "symmetric-large",
+  "split": "test",
+  "n_tickets": 120,
+  "mock": false,
+  "seed": 1,
+  "model_small": "deepseek/deepseek-flash",
+  "model_large": "deepseek/deepseek-v4-pro",
+  "confidence_threshold": 0.7,
+  "max_concurrency": 4,
+  "started_at_utc": "2026-12-19T20:54:30+00:00",
+  "finished_at_utc": "2026-12-19T20:55:26+00:00",
+  "price_tier_at_start": "off_peak",
+  "pricing_source": "https://api-docs.deepseek.com/quick_start/pricing",
+  "pricing_retrieved_at": "2026-12-19",
+  "pii_masked": {
+    "USUARIO": 7,
+    "TELEFONE": 3,
+    "IP": 2,
+    "EMAIL": 2,
+    "CPF": 2
+  },
+  "git_commit": "833da0a"
+}
