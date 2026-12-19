@@ -46,7 +46,7 @@ async def run_eval(
                 f"{label} r{i + 1}: acerto={m['acc_all']:.3f} custo=US${m['cost_usd']:.4f} "
                 f"falhas={m['n_failed']} -> {run_dir.name}"
             )
-            runs.append({"run_dir": str(run_dir.relative_to(ROOT)), "meta": out["meta"], "metrics": m})
+            runs.append({"run_dir": run_dir.relative_to(ROOT).as_posix(), "meta": out["meta"], "metrics": m})
         keys = runs[0]["metrics"].keys()
         aggregate = {}
         for k in keys:
