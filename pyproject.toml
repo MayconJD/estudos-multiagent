@@ -1,0 +1,51 @@
+[project]
+name = "triage"
+version = "0.1.0"
+description = "Triagem de chamados de TI: arquitetura multiagente simétrica vs. assimétrica (Google ADK + DeepSeek)"
+authors = [
+    { name = "Maycon J. Deláqua", email = "maycondelaqua46@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.168.3",
+    "google-adk>=2.17.1",
+    "litellm>=1.114.2",
+    "matplotlib>=3.11.2",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "pyyaml>=6.0.5",
+    "typer>=0.29.5",
+    "uvicorn>=0.58.0",
+]
+
+[project.scripts]
+triage = "triage.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "ruff>=0.17.8",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "ANN", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003", "ANN401"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["ANN"]
+"scripts/**" = ["E501"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
