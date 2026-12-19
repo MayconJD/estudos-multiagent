@@ -5,6 +5,7 @@ from __future__ import annotations
 import asyncio
 import json
 import logging
+import sys
 from enum import StrEnum
 from typing import Annotated
 
@@ -105,6 +106,8 @@ def estimate(
 
 
 def main() -> None:
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")  # acentos no console do Windows
     logging.basicConfig(level=logging.WARNING)
     app()
 
