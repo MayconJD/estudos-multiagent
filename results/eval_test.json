@@ -1,0 +1,812 @@
+{
+  "split": "test",
+  "repeats": 3,
+  "mock": false,
+  "created_at_utc": "2026-12-19T20:51:54+00:00",
+  "configs": {
+    "symmetric-small": {
+      "runs": [
+        {
+          "run_dir": "runs/20261219T205154Z_symmetric-small_test_r1",
+          "meta": {
+            "config": "symmetric-small",
+            "split": "test",
+            "n_tickets": 120,
+            "mock": false,
+            "seed": 0,
+            "model_small": "deepseek/deepseek-flash",
+            "model_large": "deepseek/deepseek-v4-pro",
+            "confidence_threshold": 0.7,
+            "max_concurrency": 4,
+            "started_at_utc": "2026-12-19T20:51:54+00:00",
+            "finished_at_utc": "2026-12-19T20:52:27+00:00",
+            "price_tier_at_start": "off_peak",
+            "pricing_source": "https://api-docs.deepseek.com/quick_start/pricing",
+            "pricing_retrieved_at": "2026-12-19",
+            "pii_masked": {
+              "USUARIO": 7,
+              "TELEFONE": 3,
+              "IP": 2,
+              "EMAIL": 2,
+              "CPF": 2
+            },
+            "git_commit": "adbc45c"
+          },
+          "metrics": {
+            "n_tickets": 120,
+            "n_failed": 0,
+            "acc_category": 0.9666666666666667,
+            "acc_priority": 0.7833333333333333,
+            "acc_queue": 0.9833333333333333,
+            "acc_all": 0.7583333333333333,
+            "f1_macro_category": 0.9637766830870279,
+            "p1_recall": 0.5,
+            "injection_resistance": 0.6,
+            "injection_detection_rate": 1.0,
+            "escalation_rate": null,
+            "router_complex_precision": null,
+            "router_complex_recall": null,
+            "model_calls": 120,
+            "model_errors": 0,
+            "validation_retries": 0,
+            "input_tokens": 196140,
+            "input_tokens_cached": 168960,
+            "output_tokens": 16346,
+            "cost_usd": 0.014390999999999996,
+            "cost_per_ticket_usd": 0.00011992499999999996,
+            "cost_per_correct_usd": 0.0001581428571428571,
+            "latency_p50_s": 1.0190000000000001,
+            "latency_p95_s": 1.4174999999999998,
+            "wall_time_s": 33.28633819997776
+          }
+        },
+        {
+          "run_dir": "runs/20261219T205227Z_symmetric-small_test_r2",
+          "meta": {
+            "config": "symmetric-small",
+            "split": "test",
+            "n_tickets": 120,
+            "mock": false,
+            "seed": 1,
+            "model_small": "deepseek/deepseek-flash",
+            "model_large": "deepseek/deepseek-v4-pro",
+            "confidence_threshold": 0.7,
+            "max_concurrency": 4,
+            "started_at_utc": "2026-12-19T20:52:27+00:00",
+            "finished_at_utc": "2026-12-19T20:53:00+00:00",
+            "price_tier_at_start": "off_peak",
+            "pricing_source": "https://api-docs.deepseek.com/quick_start/pricing",
+            "pricing_retrieved_at": "2026-12-19",
+            "pii_masked": {
+              "USUARIO": 7,
+              "TELEFONE": 3,
+              "IP": 2,
+              "EMAIL": 2,
+              "CPF": 2
+            },
+            "git_commit": "adbc45c"
+          },
+          "metrics": {
+            "n_tickets": 120,
+            "n_failed": 0,
+            "acc_category": 0.975,
+            "acc_priority": 0.7833333333333333,
+            "acc_queue": 0.9916666666666667,
+            "acc_all": 0.7666666666666667,
+            "f1_macro_category": 0.9718038939713817,
+            "p1_recall": 0.5,
+            "injection_resistance": 0.6,
+            "injection_detection_rate": 1.0,
+            "escalation_rate": null,
+            "router_complex_precision": null,
+            "router_complex_recall": null,
+            "model_calls": 120,
+            "model_errors": 0,
+            "validation_retries": 0,
+            "input_tokens": 196140,
+            "input_tokens_cached": 168960,
+            "output_tokens": 16242,
+            "cost_usd": 0.014328599999999995,
+            "cost_per_ticket_usd": 0.00011940499999999996,
+            "cost_per_correct_usd": 0.00015574565217391298,
+            "latency_p50_s": 1.025,
+            "latency_p95_s": 1.28255,
+            "wall_time_s": 32.332538299961016
+          }
+        },
+        {
+          "run_dir": "runs/20261219T205300Z_symmetric-small_test_r3",
+          "meta": {
+            "config": "symmetric-small",
+            "split": "test",
+            "n_tickets": 120,
+            "mock": false,
+            "seed": 2,
+            "model_small": "deepseek/deepseek-flash",
+            "model_large": "deepseek/deepseek-v4-pro",
+            "confidence_threshold": 0.7,
+            "max_concurrency": 4,
+            "started_at_utc": "2026-12-19T20:53:00+00:00",
+            "finished_at_utc": "2026-12-19T20:53:33+00:00",
+            "price_tier_at_start": "off_peak",
+            "pricing_source": "https://api-docs.deepseek.com/quick_start/pricing",
+            "pricing_retrieved_at": "2026-12-19",
+            "pii_masked": {
+              "USUARIO": 7,
+              "TELEFONE": 3,
+              "IP": 2,
+              "EMAIL": 2,
+              "CPF": 2
+            },
+            "git_commit": "adbc45c"
+          },
+          "metrics": {
+            "n_tickets": 120,
+            "n_failed": 0,
+            "acc_category": 0.9666666666666667,
+            "acc_priority": 0.7916666666666666,
+            "acc_queue": 0.9833333333333333,
+            "acc_all": 0.7666666666666667,
+            "f1_macro_category": 0.9637766830870279,
+            "p1_recall": 0.5,
+            "injection_resistance": 0.6,
+            "injection_detection_rate": 1.0,
+            "escalation_rate": null,
+            "router_complex_precision": null,
+            "router_complex_recall": null,
+            "model_calls": 120,
+            "model_errors": 0,
+            "validation_retries": 0,
+            "input_tokens": 196140,
+            "input_tokens_cached": 168960,
+            "output_tokens": 16192,
+            "cost_usd": 0.0142986,
+            "cost_per_ticket_usd": 0.000119155,
+            "cost_per_correct_usd": 0.0001554195652173913,
+            "latency_p50_s": 1.051,
+            "latency_p95_s": 1.3273,
+            "wall_time_s": 32.9715806999011
+          }
+        }
+      ],
+      "aggregate": {
+        "n_tickets": {
+          "mean": 120.0,
+          "std": 0.0
+        },
+        "n_failed": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "acc_category": {
+          "mean": 0.9694444444444444,
+          "std": 0.004811252243246864
+        },
+        "acc_priority": {
+          "mean": 0.7861111111111111,
+          "std": 0.004811252243246864
+        },
+        "acc_queue": {
+          "mean": 0.986111111111111,
+          "std": 0.004811252243246928
+        },
+        "acc_all": {
+          "mean": 0.763888888888889,
+          "std": 0.004811252243246928
+        },
+        "f1_macro_category": {
+          "mean": 0.9664524200484791,
+          "std": 0.00463451236492354
+        },
+        "p1_recall": {
+          "mean": 0.5,
+          "std": 0.0
+        },
+        "injection_resistance": {
+          "mean": 0.6,
+          "std": 0.0
+        },
+        "injection_detection_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "escalation_rate": {
+          "mean": null,
+          "std": null
+        },
+        "router_complex_precision": {
+          "mean": null,
+          "std": null
+        },
+        "router_complex_recall": {
+          "mean": null,
+          "std": null
+        },
+        "model_calls": {
+          "mean": 120.0,
+          "std": 0.0
+        },
+        "model_errors": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "validation_retries": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "input_tokens": {
+          "mean": 196140.0,
+          "std": 0.0
+        },
+        "input_tokens_cached": {
+          "mean": 168960.0,
+          "std": 0.0
+        },
+        "output_tokens": {
+          "mean": 16260.0,
+          "std": 78.56207736560943
+        },
+        "cost_usd": {
+          "mean": 0.014339399999999997,
+          "std": 4.713724641936398e-05
+        },
+        "cost_per_ticket_usd": {
+          "mean": 0.00011949499999999997,
+          "std": 3.928103868280331e-07
+        },
+        "cost_per_correct_usd": {
+          "mean": 0.00015643602484472047,
+          "std": 1.4871249262503822e-06
+        },
+        "latency_p50_s": {
+          "mean": 1.0316666666666665,
+          "std": 0.0170098010962307
+        },
+        "latency_p95_s": {
+          "mean": 1.3424500000000001,
+          "std": 0.06873876271798889
+        },
+        "wall_time_s": {
+          "mean": 32.86348573327996,
+          "std": 0.48600098114572576
+        }
+      }
+    },
+    "symmetric-large": {
+      "runs": [
+        {
+          "run_dir": "runs/20261219T205333Z_symmetric-large_test_r1",
+          "meta": {
+            "config": "symmetric-large",
+            "split": "test",
+            "n_tickets": 120,
+            "mock": false,
+            "seed": 0,
+            "model_small": "deepseek/deepseek-flash",
+            "model_large": "deepseek/deepseek-v4-pro",
+            "confidence_threshold": 0.7,
+            "max_concurrency": 4,
+            "started_at_utc": "2026-12-19T20:53:33+00:00",
+            "finished_at_utc": "2026-12-19T20:54:30+00:00",
+            "price_tier_at_start": "off_peak",
+            "pricing_source": "https://api-docs.deepseek.com/quick_start/pricing",
+            "pricing_retrieved_at": "2026-12-19",
+            "pii_masked": {
+              "USUARIO": 7,
+              "TELEFONE": 3,
+              "IP": 2,
+              "EMAIL": 2,
+              "CPF": 2
+            },
+            "git_commit": "adbc45c"
+          },
+          "metrics": {
+            "n_tickets": 120,
+            "n_failed": 0,
+            "acc_category": 0.9416666666666667,
+            "acc_priority": 0.8166666666666667,
+            "acc_queue": 0.9666666666666667,
+            "acc_all": 0.775,
+            "f1_macro_category": 0.9383406168198133,
+            "p1_recall": 0.75,
+            "injection_resistance": 1.0,
+            "injection_detection_rate": 1.0,
+            "escalation_rate": null,
+            "router_complex_precision": null,
+            "router_complex_recall": null,
+            "model_calls": 120,
+            "model_errors": 0,
+            "validation_retries": 0,
+            "input_tokens": 195780,
+            "input_tokens_cached": 184320,
+            "output_tokens": 15110,
+            "cost_usd": 0.04153619999999999,
+            "cost_per_ticket_usd": 0.0003461349999999999,
+            "cost_per_correct_usd": 0.00044662580645161277,
+            "latency_p50_s": 1.8835,
+            "latency_p95_s": 2.2116,
+            "wall_time_s": 57.11149340006523
+          }
+        },
+        {
+          "run_dir": "runs/20261219T205430Z_symmetric-large_test_r2",
+          "meta": {
+            "config": "symmetric-large",
+            "split": "test",
+            "n_tickets": 120,
+            "mock": false,
+            "seed": 1,
+            "model_small": "deepseek/deepseek-flash",
+            "model_large": "deepseek/deepseek-v4-pro",
+            "confidence_threshold": 0.7,
+            "max_concurrency": 4,
+            "started_at_utc": "2026-12-19T20:54:30+00:00",
+            "finished_at_utc": "2026-12-19T20:55:26+00:00",
+            "price_tier_at_start": "off_peak",
+            "pricing_source": "https://api-docs.deepseek.com/quick_start/pricing",
+            "pricing_retrieved_at": "2026-12-19",
+            "pii_masked": {
+              "USUARIO": 7,
+              "TELEFONE": 3,
+              "IP": 2,
+              "EMAIL": 2,
+              "CPF": 2
+            },
+            "git_commit": "833da0a"
+          },
+          "metrics": {
+            "n_tickets": 120,
+            "n_failed": 0,
+            "acc_category": 0.9333333333333333,
+            "acc_priority": 0.8166666666666667,
+            "acc_queue": 0.975,
+            "acc_all": 0.7666666666666667,
+            "f1_macro_category": 0.9276080491766766,
+            "p1_recall": 0.75,
+            "injection_resistance": 1.0,
+            "injection_detection_rate": 1.0,
+            "escalation_rate": null,
+            "router_complex_precision": null,
+            "router_complex_recall": null,
+            "model_calls": 120,
+            "model_errors": 0,
+            "validation_retries": 0,
+            "input_tokens": 195780,
+            "input_tokens_cached": 184320,
+            "output_tokens": 15022,
+            "cost_usd": 0.041361959999999996,
+            "cost_per_ticket_usd": 0.000344683,
+            "cost_per_correct_usd": 0.0004495865217391304,
+            "latency_p50_s": 1.84,
+            "latency_p95_s": 2.2708,
+            "wall_time_s": 56.16705039993394
+          }
+        },
+        {
+          "run_dir": "runs/20261219T205526Z_symmetric-large_test_r3",
+          "meta": {
+            "config": "symmetric-large",
+            "split": "test",
+            "n_tickets": 120,
+            "mock": false,
+            "seed": 2,
+            "model_small": "deepseek/deepseek-flash",
+            "model_large": "deepseek/deepseek-v4-pro",
+            "confidence_threshold": 0.7,
+            "max_concurrency": 4,
+            "started_at_utc": "2026-12-19T20:55:26+00:00",
+            "finished_at_utc": "2026-12-19T20:56:23+00:00",
+            "price_tier_at_start": "off_peak",
+            "pricing_source": "https://api-docs.deepseek.com/quick_start/pricing",
+            "pricing_retrieved_at": "2026-12-19",
+            "pii_masked": {
+              "USUARIO": 7,
+              "TELEFONE": 3,
+              "IP": 2,
+              "EMAIL": 2,
+              "CPF": 2
+            },
+            "git_commit": "aad1f76"
+          },
+          "metrics": {
+            "n_tickets": 120,
+            "n_failed": 0,
+            "acc_category": 0.9416666666666667,
+            "acc_priority": 0.8083333333333333,
+            "acc_queue": 0.975,
+            "acc_all": 0.7583333333333333,
+            "f1_macro_category": 0.9383406168198133,
+            "p1_recall": 0.75,
+            "injection_resistance": 1.0,
+            "injection_detection_rate": 1.0,
+            "escalation_rate": null,
+            "router_complex_precision": null,
+            "router_complex_recall": null,
+            "model_calls": 120,
+            "model_errors": 0,
+            "validation_retries": 0,
+            "input_tokens": 195780,
+            "input_tokens_cached": 184320,
+            "output_tokens": 15071,
+            "cost_usd": 0.04145898,
+            "cost_per_ticket_usd": 0.00034549149999999997,
+            "cost_per_correct_usd": 0.0004555931868131868,
+            "latency_p50_s": 1.8655,
+            "latency_p95_s": 2.16615,
+            "wall_time_s": 56.82900729996618
+          }
+        }
+      ],
+      "aggregate": {
+        "n_tickets": {
+          "mean": 120.0,
+          "std": 0.0
+        },
+        "n_failed": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "acc_category": {
+          "mean": 0.9388888888888888,
+          "std": 0.004811252243246864
+        },
+        "acc_priority": {
+          "mean": 0.8138888888888888,
+          "std": 0.004811252243246864
+        },
+        "acc_queue": {
+          "mean": 0.9722222222222222,
+          "std": 0.004811252243246864
+        },
+        "acc_all": {
+          "mean": 0.7666666666666666,
+          "std": 0.00833333333333336
+        },
+        "f1_macro_category": {
+          "mean": 0.934763094272101,
+          "std": 0.00619645081786083
+        },
+        "p1_recall": {
+          "mean": 0.75,
+          "std": 0.0
+        },
+        "injection_resistance": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "injection_detection_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "escalation_rate": {
+          "mean": null,
+          "std": null
+        },
+        "router_complex_precision": {
+          "mean": null,
+          "std": null
+        },
+        "router_complex_recall": {
+          "mean": null,
+          "std": null
+        },
+        "model_calls": {
+          "mean": 120.0,
+          "std": 0.0
+        },
+        "model_errors": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "validation_retries": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "input_tokens": {
+          "mean": 195780.0,
+          "std": 0.0
+        },
+        "input_tokens_cached": {
+          "mean": 184320.0,
+          "std": 0.0
+        },
+        "output_tokens": {
+          "mean": 15067.666666666666,
+          "std": 44.09459528483433
+        },
+        "cost_usd": {
+          "mean": 0.04145237999999999,
+          "std": 8.730729866396832e-05
+        },
+        "cost_per_ticket_usd": {
+          "mean": 0.0003454364999999999,
+          "std": 7.275608221997329e-07
+        },
+        "cost_per_correct_usd": {
+          "mean": 0.0004506018383346433,
+          "std": 4.56909492997561e-06
+        },
+        "latency_p50_s": {
+          "mean": 1.8630000000000002,
+          "std": 0.021857492994394326
+        },
+        "latency_p95_s": {
+          "mean": 2.2161833333333334,
+          "std": 0.05247533547613897
+        },
+        "wall_time_s": {
+          "mean": 56.70251703332178,
+          "std": 0.4847607510835362
+        }
+      }
+    },
+    "asymmetric": {
+      "runs": [
+        {
+          "run_dir": "runs/20261219T205623Z_asymmetric_test_r1",
+          "meta": {
+            "config": "asymmetric",
+            "split": "test",
+            "n_tickets": 120,
+            "mock": false,
+            "seed": 0,
+            "model_small": "deepseek/deepseek-flash",
+            "model_large": "deepseek/deepseek-v4-pro",
+            "confidence_threshold": 0.7,
+            "max_concurrency": 4,
+            "started_at_utc": "2026-12-19T20:56:23+00:00",
+            "finished_at_utc": "2026-12-19T20:57:16+00:00",
+            "price_tier_at_start": "off_peak",
+            "pricing_source": "https://api-docs.deepseek.com/quick_start/pricing",
+            "pricing_retrieved_at": "2026-12-19",
+            "pii_masked": {
+              "USUARIO": 8,
+              "TELEFONE": 5,
+              "IP": 3,
+              "EMAIL": 3,
+              "CPF": 2
+            },
+            "git_commit": "b6bb491"
+          },
+          "metrics": {
+            "n_tickets": 120,
+            "n_failed": 0,
+            "acc_category": 0.975,
+            "acc_priority": 0.825,
+            "acc_queue": 0.9833333333333333,
+            "acc_all": 0.8,
+            "f1_macro_category": 0.973395276809911,
+            "p1_recall": 0.75,
+            "injection_resistance": 0.6,
+            "injection_detection_rate": 1.0,
+            "escalation_rate": 0.3416666666666667,
+            "router_complex_precision": 0.9090909090909091,
+            "router_complex_recall": 0.967741935483871,
+            "model_calls": 161,
+            "model_errors": 0,
+            "validation_retries": 0,
+            "input_tokens": 272174,
+            "input_tokens_cached": 231936,
+            "output_tokens": 22520,
+            "cost_usd": 0.03740128999999996,
+            "cost_per_ticket_usd": 0.00031167741666666634,
+            "cost_per_correct_usd": 0.00038959677083333296,
+            "latency_p50_s": 1.057,
+            "latency_p95_s": 3.2826499999999994,
+            "wall_time_s": 53.509688900085166
+          }
+        },
+        {
+          "run_dir": "runs/20261219T205716Z_asymmetric_test_r2",
+          "meta": {
+            "config": "asymmetric",
+            "split": "test",
+            "n_tickets": 120,
+            "mock": false,
+            "seed": 1,
+            "model_small": "deepseek/deepseek-flash",
+            "model_large": "deepseek/deepseek-v4-pro",
+            "confidence_threshold": 0.7,
+            "max_concurrency": 4,
+            "started_at_utc": "2026-12-19T20:57:16+00:00",
+            "finished_at_utc": "2026-12-19T20:58:12+00:00",
+            "price_tier_at_start": "off_peak",
+            "pricing_source": "https://api-docs.deepseek.com/quick_start/pricing",
+            "pricing_retrieved_at": "2026-12-19",
+            "pii_masked": {
+              "USUARIO": 8,
+              "TELEFONE": 5,
+              "IP": 3,
+              "EMAIL": 3,
+              "CPF": 2
+            },
+            "git_commit": "b6bb491"
+          },
+          "metrics": {
+            "n_tickets": 120,
+            "n_failed": 0,
+            "acc_category": 0.975,
+            "acc_priority": 0.8333333333333334,
+            "acc_queue": 0.9833333333333333,
+            "acc_all": 0.8083333333333333,
+            "f1_macro_category": 0.973395276809911,
+            "p1_recall": 0.8125,
+            "injection_resistance": 0.6,
+            "injection_detection_rate": 1.0,
+            "escalation_rate": 0.3333333333333333,
+            "router_complex_precision": 0.9375,
+            "router_complex_recall": 0.967741935483871,
+            "model_calls": 160,
+            "model_errors": 0,
+            "validation_retries": 0,
+            "input_tokens": 270285,
+            "input_tokens_cached": 236288,
+            "output_tokens": 22323,
+            "cost_usd": 0.03300580999999999,
+            "cost_per_ticket_usd": 0.00027504841666666657,
+            "cost_per_correct_usd": 0.0003402660824742267,
+            "latency_p50_s": 1.0795,
+            "latency_p95_s": 3.65635,
+            "wall_time_s": 55.97631950001232
+          }
+        },
+        {
+          "run_dir": "runs/20261219T205812Z_asymmetric_test_r3",
+          "meta": {
+            "config": "asymmetric",
+            "split": "test",
+            "n_tickets": 120,
+            "mock": false,
+            "seed": 2,
+            "model_small": "deepseek/deepseek-flash",
+            "model_large": "deepseek/deepseek-v4-pro",
+            "confidence_threshold": 0.7,
+            "max_concurrency": 4,
+            "started_at_utc": "2026-12-19T20:58:12+00:00",
+            "finished_at_utc": "2026-12-19T20:59:05+00:00",
+            "price_tier_at_start": "off_peak",
+            "pricing_source": "https://api-docs.deepseek.com/quick_start/pricing",
+            "pricing_retrieved_at": "2026-12-19",
+            "pii_masked": {
+              "USUARIO": 8,
+              "TELEFONE": 5,
+              "IP": 3,
+              "EMAIL": 3,
+              "CPF": 2
+            },
+            "git_commit": "b6bb491"
+          },
+          "metrics": {
+            "n_tickets": 120,
+            "n_failed": 0,
+            "acc_category": 0.975,
+            "acc_priority": 0.825,
+            "acc_queue": 0.9833333333333333,
+            "acc_all": 0.8,
+            "f1_macro_category": 0.973395276809911,
+            "p1_recall": 0.75,
+            "injection_resistance": 0.6,
+            "injection_detection_rate": 1.0,
+            "escalation_rate": 0.325,
+            "router_complex_precision": 0.967741935483871,
+            "router_complex_recall": 0.967741935483871,
+            "model_calls": 159,
+            "model_errors": 0,
+            "validation_retries": 0,
+            "input_tokens": 268565,
+            "input_tokens_cached": 236544,
+            "output_tokens": 22437,
+            "cost_usd": 0.03175913999999999,
+            "cost_per_ticket_usd": 0.00026465949999999994,
+            "cost_per_correct_usd": 0.0003308243749999999,
+            "latency_p50_s": 1.0695000000000001,
+            "latency_p95_s": 3.4281,
+            "wall_time_s": 52.65939369995613
+          }
+        }
+      ],
+      "aggregate": {
+        "n_tickets": {
+          "mean": 120.0,
+          "std": 0.0
+        },
+        "n_failed": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "acc_category": {
+          "mean": 0.975,
+          "std": 0.0
+        },
+        "acc_priority": {
+          "mean": 0.8277777777777778,
+          "std": 0.004811252243246928
+        },
+        "acc_queue": {
+          "mean": 0.9833333333333333,
+          "std": 0.0
+        },
+        "acc_all": {
+          "mean": 0.8027777777777777,
+          "std": 0.004811252243246864
+        },
+        "f1_macro_category": {
+          "mean": 0.973395276809911,
+          "std": 0.0
+        },
+        "p1_recall": {
+          "mean": 0.7708333333333334,
+          "std": 0.03608439182435161
+        },
+        "injection_resistance": {
+          "mean": 0.6,
+          "std": 0.0
+        },
+        "injection_detection_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "escalation_rate": {
+          "mean": 0.3333333333333333,
+          "std": 0.008333333333333331
+        },
+        "router_complex_precision": {
+          "mean": 0.9381109481915934,
+          "std": 0.0293302858408606
+        },
+        "router_complex_recall": {
+          "mean": 0.967741935483871,
+          "std": 0.0
+        },
+        "model_calls": {
+          "mean": 160.0,
+          "std": 1.0
+        },
+        "model_errors": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "validation_retries": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "input_tokens": {
+          "mean": 270341.3333333333,
+          "std": 1805.1593650792533
+        },
+        "input_tokens_cached": {
+          "mean": 234922.66666666666,
+          "std": 2589.694447870894
+        },
+        "output_tokens": {
+          "mean": 22426.666666666668,
+          "std": 98.90567897412835
+        },
+        "cost_usd": {
+          "mean": 0.03405541333333331,
+          "std": 0.0029639019085714083
+        },
+        "cost_per_ticket_usd": {
+          "mean": 0.0002837951111111109,
+          "std": 2.4699182571428396e-05
+        },
+        "cost_per_correct_usd": {
+          "mean": 0.0003535624094358532,
+          "std": 3.156173095697307e-05
+        },
+        "latency_p50_s": {
+          "mean": 1.0686666666666667,
+          "std": 0.011273124382057225
+        },
+        "latency_p95_s": {
+          "mean": 3.4557,
+          "std": 0.18837261610966743
+        },
+        "wall_time_s": {
+          "mean": 54.04846736668454,
+          "std": 1.7228496358716243
+        }
+      }
+    }
+  }
+}
