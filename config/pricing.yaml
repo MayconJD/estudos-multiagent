@@ -1,0 +1,26 @@
+# Preços DeepSeek em US$ por 1 milhão de tokens.
+# Fonte: https://api-docs.deepseek.com/quick_start/pricing
+# Consultado em: 2026-12-19 (IDs confirmados via GET https://api.deepseek.com/models)
+#
+# Tarifa por horário (nota 2 da página de preços): "Off-peak rates are half of the
+# peak rates. Peak hours are 01:00 - 04:00 and 06:00 - 10:00 UTC, Monday through
+# Friday, excluding Chinese public holidays." Os feriados chineses não são modelados:
+# em feriado o custo real é menor que o calculado aqui (estimativa conservadora).
+source: https://api-docs.deepseek.com/quick_start/pricing
+retrieved_at: "2026-12-19"
+currency: USD
+unit: per_1m_tokens
+peak_hours_utc:          # [inicio, fim) em horas UTC, só de segunda a sexta
+  - [1, 4]
+  - [6, 10]
+models:
+  deepseek-flash:        # servido por DeepSeek-V4.1-Flash-1214
+    peak:     {input_cache_hit: 0.006, input_cache_miss: 0.30, output: 1.20}
+    off_peak: {input_cache_hit: 0.003, input_cache_miss: 0.15, output: 0.60}
+  deepseek-v4-pro:       # DeepSeek-V4-Pro-0813
+    peak:     {input_cache_hit: 0.044, input_cache_miss: 1.32, output: 3.96}
+    off_peak: {input_cache_hit: 0.022, input_cache_miss: 0.66, output: 1.98}
+# Preço usado para custo SIMULADO do MockLlm (traces marcados com simulated=true).
+mock_aliases:
+  mock-small: deepseek-flash
+  mock-large: deepseek-v4-pro
