@@ -84,7 +84,7 @@ def chart_pareto(summary: dict[str, Any], out: Path) -> list[str]:
             label=name,
         )
         ax.annotate(
-            f"{name}\n{y:.1%}", (x, y), textcoords="offset points", xytext=(10, -4), fontsize=9, color=TEXT
+            f"{name}\n{y:.1%}", (x, y), textcoords="offset points", xytext=(8, 6), fontsize=9, color=TEXT
         )
     ax.set_xlabel("Custo por chamado (US$ por mil chamados)")
     ax.set_ylabel("Acerto completo (categoria + prioridade + fila)")

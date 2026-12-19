@@ -9,3 +9,6 @@ runs/*
 !runs/.gitkeep
 dist/
 *.egg-info/
+
+# Saídas simuladas (MockLlm) não são resultados
+results/*_mock*
